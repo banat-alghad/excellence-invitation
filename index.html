@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="closed">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>صباحٌ يليق بتميّزكنّ</title>
+<meta name="claude:search" content="دعوة إلكترونية رسمية فاخرة للاحتفاء بالتميّز المؤسسي لمدارس بنات الغد الأهلية: مشهد افتتاحي بخلفية عاجية وبتلات بيضاء وومضات ضوء، وظرف وردي مزخرف بنقش بارز مغلق بوردة عاجية منحوتة. عند لمسه تخرج ورقة دعوة بحواف دانتيل وإطار شعار بيضاوي من الدانتيل وبطاقة وردية بنسبة ٩٤٪ بالذهبي المعدني، مع توقيع مديرة المدرسة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#34203a;--body:#4a3550;--mauve:#8a5f86;--line:#d3a9c3;--ivory:#fbf7f3;
+  --fiber:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9 .55' numOctaves='4' seed='9' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .45 0 0 0 0 .33 0 0 0 0 .38 0 0 0 .06 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  --foil:linear-gradient(112deg,#5e3d0c 0%,#a4741f 12%,#e7c467 24%,#fff3c2 31%,#d2a548 38%,#80580f 50%,#c4943a 62%,#f9e3a0 71%,#fffbe6 75%,#c08c32 84%,#6e4a10 100%)}
+*{box-sizing:border-box;min-width:0}
+html{overflow-x:clip;background:var(--ivory)}
+body{margin:0;min-height:100svh;color:var(--ink);font:400 16px/2 "IBM Plex Sans Arabic",sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+html.closed body{overflow:hidden;height:100svh}
+
+/* ---------- the room: paper, light, corners, air ---------- */
+.bg{position:fixed;inset:0;z-index:0;pointer-events:none;background:
+  radial-gradient(48% 34% at 50% 58%,rgba(255,255,255,.95),transparent 70%),
+  radial-gradient(60% 42% at 92% 4%,rgba(238,186,214,.5),transparent 72%),
+  radial-gradient(55% 40% at 4% 98%,rgba(222,196,236,.45),transparent 72%),
+  var(--fiber),var(--ivory)}
+.bg::after{content:"";position:absolute;inset:-20%;background:linear-gradient(115deg,transparent 38%,rgba(246,205,226,.32) 48%,rgba(255,255,255,.35) 52%,transparent 62%);
+  animation:sweep 16s ease-in-out infinite alternate}
+@keyframes sweep{from{transform:translateX(-18%)}to{transform:translateX(18%)}}
+.air{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.air i{position:absolute;display:block}
+.glint{width:12px;height:12px;animation:twinkle var(--t) ease-in-out var(--d) infinite}
+.glint::before{content:"";position:absolute;inset:0;background:radial-gradient(circle,#fff 0 18%,transparent 19%),conic-gradient(from 45deg,transparent 0 10%,#fff 11% 14%,transparent 15% 35%,#fff 36% 39%,transparent 40% 60%,#fff 61% 64%,transparent 65% 85%,#fff 86% 89%,transparent 90%);
+  filter:drop-shadow(0 0 3px rgba(255,255,255,.95)) drop-shadow(0 0 1px rgba(150,120,140,.25))}
+@keyframes twinkle{0%,100%{opacity:0;transform:scale(.4) rotate(0)}50%{opacity:1;transform:scale(1) rotate(45deg)}}
+.fall{top:-30px;animation:fall var(--t) linear var(--d) infinite}
+.fall b{display:block;animation:sway calc(var(--t)/5) ease-in-out infinite alternate}
+@keyframes fall{from{transform:translateY(-5vh)}to{transform:translateY(112vh)}}
+@keyframes sway{from{transform:translateX(-14px) rotate(-30deg)}to{transform:translateX(14px) rotate(40deg)}}
+.petal b{width:11px;height:15px;border-radius:70% 0 70% 0;background:#fff;box-shadow:0 2px 3px rgba(120,80,100,.18)}
+.bit b{width:6px;height:9px;border-radius:1px;background:var(--c);opacity:.95;box-shadow:0 1px 2px rgba(120,90,110,.16)}
+
+/* ---------- stage ---------- */
+.stage{position:relative;z-index:1;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:max(14px,env(safe-area-inset-top)) 0 max(18px,env(safe-area-inset-bottom))}
+.comp{position:relative;width:min(88vw,440px);height:calc(min(88vw,440px)*1.74);container-type:inline-size;
+  transform:translateY(var(--dy,0px)) scale(var(--sc,1));transform-origin:50% 80%;transition:transform 1.7s cubic-bezier(.65,0,.25,1)}
+html.closed .comp{--sc:1.03}
+
+.env{position:absolute;left:0;right:0;top:110cqw;height:64cqw;direction:ltr;cursor:pointer;outline:none}
+html.closed .env{animation:hover 5.5s ease-in-out infinite}
+@keyframes hover{50%{transform:translateY(-1.1cqw) rotate(-.5deg)}}
+.mat{position:absolute;left:-4cqw;right:-3cqw;top:-5cqw;bottom:-4cqw;transform:rotate(-4.5deg);z-index:0;pointer-events:none}
+.mat svg{width:100%;height:100%;display:block;overflow:visible;filter:drop-shadow(0 1cqw 1.6cqw rgba(90,50,75,.14))}
+.ground{position:absolute;left:3%;right:3%;bottom:-3.6cqw;height:7cqw;z-index:0;background:radial-gradient(closest-side,rgba(90,40,75,.34),transparent);transition:opacity .6s}
+.env>svg{position:absolute;inset:0;width:100%;height:100%;display:block;overflow:visible}
+.inside{z-index:1}
+.pocket{z-index:5;pointer-events:none;filter:drop-shadow(0 .3cqw .5cqw rgba(90,40,75,.18))}
+.flap{position:absolute;left:0;right:0;top:0;height:62.5%;z-index:6;transform-origin:50% 0;transform-style:preserve-3d;
+  transform:perspective(1100px) rotateX(0);transition:transform 1.4s cubic-bezier(.55,.05,.25,1)}
+.flap svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.flap .out{filter:drop-shadow(0 .9cqw 1cqw rgba(90,35,70,.3))}
+.flap .in{transform:rotateX(180deg)}
+html.opening .flap{transform:perspective(1100px) rotateX(180deg)}
+.flap.low{z-index:0}
+
+.rose{position:absolute;left:40%;top:40%;width:20cqw;z-index:9;filter:drop-shadow(0 .5cqw .5cqw rgba(90,40,70,.35)) drop-shadow(0 1.4cqw 1.6cqw rgba(90,40,70,.2));transition:transform .5s}
+.rose svg{display:block;width:100%;overflow:visible}
+.rose::before,.rose::after{content:"";position:absolute;inset:6%;border-radius:50%;border:1.5px solid rgba(255,255,255,.95);box-shadow:0 0 10px rgba(236,170,206,.8);opacity:0}
+html.closed .rose::before{animation:ripple 2.8s ease-out infinite}
+html.closed .rose::after{animation:ripple 2.8s ease-out 1.4s infinite}
+@keyframes ripple{0%{transform:scale(.85);opacity:.95}100%{transform:scale(1.9);opacity:0}}
+html.opening .rose{animation:press .6s ease}
+@keyframes press{40%{transform:scale(.9)}}
+
+.say{position:absolute;left:-6cqw;right:-6cqw;text-align:center;direction:rtl;transition:opacity .7s ease,transform .9s ease}
+.say.top{bottom:calc(100% + 11cqw);font:500 clamp(19px,5.6cqw,25px)/1.6 "IBM Plex Sans Arabic",sans-serif;color:var(--ink)}
+.say.top::after{content:"";display:block;width:12cqw;height:1px;margin:3cqw auto 0;background:var(--line)}
+.say.bot{top:calc(100% + 9cqw);font:400 clamp(14px,3.9cqw,16px)/1.7 "IBM Plex Sans Arabic",sans-serif;color:var(--mauve)}
+.say.bot span{display:inline-block;animation:nudge 2.8s ease-in-out infinite}
+@keyframes nudge{50%{transform:translateY(-3px);opacity:.75}}
+html.opening .say{opacity:0;transform:translateY(-6px);pointer-events:none;transition-duration:.35s}
+
+/* ---------- pieces that come out ---------- */
+.cards{position:absolute;left:0;right:0;top:-120cqw;bottom:0;z-index:3;clip-path:inset(-10cqw -20cqw 0 -20cqw);pointer-events:none}
+.cards>*{position:absolute;transform:translateY(150cqw);transition:transform 2s cubic-bezier(.2,.78,.22,1) var(--d,0s)}
+html.open .cards>*{transform:rotate(var(--r,0deg))}
+.f{position:relative;width:100%;height:100%}
+html.done .f{animation:drift var(--t,9s) ease-in-out infinite alternate}
+@keyframes drift{to{transform:translateY(-.45cqw) rotate(var(--a,.3deg))}}
+
+.letter{left:4cqw;top:16cqw;width:72cqw;height:122cqw;--r:-1.6deg;--d:0s}
+.letter .f{filter:drop-shadow(0 .4cqw .5cqw rgba(80,40,70,.16)) drop-shadow(0 2.4cqw 3.4cqw rgba(80,40,70,.14))}
+.letter .lace{position:absolute;left:-2.2cqw;top:-2.2cqw;width:calc(100% + 4.4cqw);height:calc(100% + 4.4cqw)}
+.sheet{position:absolute;inset:5cqw;background:var(--fiber),linear-gradient(160deg,#fffdfb,#fbf6f2);padding:8cqw 4.6cqw 0;text-align:center;direction:rtl}
+.sheet h1{margin:0;font:700 7.6cqw/1.5 "IBM Plex Sans Arabic",sans-serif;color:#2f1a35;text-wrap:balance}
+.hair{display:flex;align-items:center;justify-content:center;gap:2cqw;margin:3cqw auto 4.6cqw;color:var(--line)}
+.hair::before,.hair::after{content:"";width:9cqw;height:1px;background:currentColor}
+.hair i{width:1.5cqw;height:1.5cqw;transform:rotate(45deg);border:1px solid currentColor}
+.sheet p{margin:0 0 4cqw;font-size:max(13px,3.55cqw);line-height:2.05;color:var(--body)}
+.sheet .lead{font-weight:500;color:var(--ink)}
+
+.frame{left:66cqw;top:82cqw;width:35cqw;--r:5deg;--d:.35s}
+.frame .f{--t:8s;--a:-.4deg;filter:drop-shadow(0 .5cqw .6cqw rgba(80,40,70,.2)) drop-shadow(0 2cqw 2.8cqw rgba(80,40,70,.16))}
+.frame svg{display:block;width:100%;overflow:visible}
+
+/* the percentage card rests in front of the envelope */
+.front{position:absolute;inset:0;z-index:8;pointer-events:none}
+.pct{position:absolute;left:-2cqw;top:6cqw;width:32cqw;transform:translateY(12cqw);clip-path:inset(0 0 100% 0)}
+html.open .pct{animation:emerge 2.3s cubic-bezier(.3,.7,.25,1) .75s both}
+@keyframes emerge{0%{transform:translateY(12cqw) rotate(0);clip-path:inset(0 0 100% 0)}
+  48%{transform:translateY(-27cqw) rotate(-1deg);clip-path:inset(0 0 0 0)}
+  100%{transform:translateY(0) rotate(-6deg);clip-path:inset(-20% -20% -20% -20%)}}
+.pct .f{--t:7s;--a:.5deg;filter:drop-shadow(0 .4cqw .5cqw rgba(80,30,60,.25)) drop-shadow(0 1.8cqw 2.4cqw rgba(80,30,60,.2))}
+.pct svg{display:block;width:100%;overflow:visible}
+.pct b{position:absolute;inset:0;display:grid;place-items:center;direction:rtl;font:700 11.6cqw/1 "IBM Plex Sans Arabic",sans-serif;padding-bottom:.6cqw}
+.pct b span{position:relative;background:var(--foil);background-size:260% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 .16cqw 0 rgba(255,245,250,.7)) drop-shadow(0 -.1cqw 0 rgba(80,45,10,.6)) drop-shadow(0 .05cqw .15cqw rgba(90,55,15,.35));animation:foil 6s ease-in-out infinite}
+@keyframes foil{0%{background-position:0 0}55%,100%{background-position:-260% 0}}
+.pct b::after{content:"";position:absolute;left:50%;top:50%;width:60%;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%) scale(.2);opacity:0;
+  background:radial-gradient(circle,rgba(255,246,205,.95),rgba(236,196,104,.45) 40%,transparent 70%);mix-blend-mode:screen}
+html.flash .pct b::after{animation:flash 1.6s ease-out}
+@keyframes flash{0%{opacity:0;transform:translate(-50%,-50%) scale(.2)}25%{opacity:1}100%{opacity:0;transform:translate(-50%,-50%) scale(2.6)}}
+html.flash .pct b span{animation:foil 6s ease-in-out infinite,bright 1.6s ease-out}
+@keyframes bright{0%{filter:brightness(1)}25%{filter:brightness(1.6) drop-shadow(0 0 4px rgba(255,230,160,.9))}100%{filter:brightness(1)}}
+
+/* ---------- closing ---------- */
+.end{width:min(88vw,440px);margin-top:4cqw;opacity:0;transform:translateY(8px);transition:opacity 1.4s ease,transform 1.4s ease}
+html.done .end{opacity:1;transform:none}
+.end p{margin:0;text-align:center;font:400 clamp(15px,4.3vw,18px)/1.8 "IBM Plex Sans Arabic",sans-serif;color:var(--mauve)}
+.sign{margin-top:12px;display:flex;flex-direction:column;align-items:flex-end;text-align:left;line-height:1.55;padding-left:4px}
+.sign small{display:block;font:400 13px/1.6 "IBM Plex Sans Arabic",sans-serif;color:var(--mauve)}
+.sign strong{display:block;font:600 16px/1.5 "IBM Plex Sans Arabic",sans-serif;color:var(--ink)}
+.sign::before{content:"";display:block;width:56px;height:1px;background:var(--line);margin-bottom:8px}
+
+@media (prefers-reduced-motion:reduce){
+  .comp,.cards>*,.flap,.end,.say{transition-duration:.01s!important;transition-delay:0s!important}
+  .f,.rose,.rose::before,.rose::after,.pct b span,.env,.bg::after,.say.bot span,.air{animation:none!important}
+  .air{display:none}
+  html.open .pct{animation-duration:.01s;animation-delay:0s}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="1.3 .8" numOctaves="3" seed="5" result="n"/>
+      <feColorMatrix in="n" values="0 0 0 0 .32 0 0 0 0 .12 0 0 0 0 .26 0 0 0 .14 0" result="g"/>
+      <feComposite in="g" in2="SourceGraphic" operator="in" result="gi"/>
+      <feBlend in="gi" in2="SourceGraphic" mode="multiply"/>
+    </filter>
+    <linearGradient id="gL" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c784ad"/><stop offset=".85" stop-color="#d79fc1"/><stop offset="1" stop-color="#cf96b9"/></linearGradient>
+    <linearGradient id="gR" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#be7ba5"/><stop offset=".85" stop-color="#d398bc"/><stop offset="1" stop-color="#c98fb3"/></linearGradient>
+    <linearGradient id="gB" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#cc8db3"/><stop offset=".9" stop-color="#dca9c8"/><stop offset="1" stop-color="#e3b4d0"/></linearGradient>
+    <linearGradient id="gF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c98eb2"/><stop offset=".9" stop-color="#d8a3c3"/><stop offset="1" stop-color="#e0b0cc"/></linearGradient>
+    <linearGradient id="gIn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8f4677"/><stop offset=".65" stop-color="#b26b98"/></linearGradient>
+    <!-- blind-embossed geometric star lattice -->
+    <pattern id="emb" width="9" height="9" patternUnits="userSpaceOnUse">
+      <g fill="none" stroke-width=".16">
+        <g stroke="#fff" stroke-opacity=".2" transform="translate(-.12 -.12)"><path d="M4.5 1.6L5.3 3.7 7.4 4.5 5.3 5.3 4.5 7.4 3.7 5.3 1.6 4.5 3.7 3.7Z"/><circle cx="0" cy="0" r=".5"/><circle cx="9" cy="0" r=".5"/><circle cx="0" cy="9" r=".5"/><circle cx="9" cy="9" r=".5"/></g>
+        <g stroke="#7d3767" stroke-opacity=".1" transform="translate(.12 .12)"><path d="M4.5 1.6L5.3 3.7 7.4 4.5 5.3 5.3 4.5 7.4 3.7 5.3 1.6 4.5 3.7 3.7Z"/><circle cx="0" cy="0" r=".5"/><circle cx="9" cy="0" r=".5"/><circle cx="0" cy="9" r=".5"/><circle cx="9" cy="9" r=".5"/></g>
+      </g>
+    </pattern>
+    <radialGradient id="petalG" cx=".5" cy=".05" r="1.05"><stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#fbf6f2"/><stop offset=".85" stop-color="#e9ddd8"/><stop offset="1" stop-color="#d8c8c4"/></radialGradient>
+    <symbol id="rose" viewBox="-50 -50 100 100" overflow="visible"><g id="roseG"></g></symbol>
+  </defs>
+</svg>
+
+<div class="bg" aria-hidden="true"></div>
+<div class="air" id="air" aria-hidden="true"></div>
+
+<main class="stage">
+  <div class="comp" id="comp">
+    <div class="env" id="env" role="button" tabindex="0" aria-label="المسي الظرف لفتح الدعوة">
+      <div class="say top">لصانعات التميّز، بكل الحب.</div>
+
+      <div class="mat" aria-hidden="true"><svg id="mat" viewBox="0 0 107 73" preserveAspectRatio="none"></svg></div>
+      <div class="ground"></div>
+
+      <svg class="inside" viewBox="0 0 100 64" preserveAspectRatio="none" aria-hidden="true">
+        <rect width="100" height="64" rx=".6" fill="url(#gIn)" filter="url(#grain)"/>
+        <path d="M0 0L50 36 100 0" fill="none" stroke="#7d3767" stroke-width=".3" opacity=".45"/>
+      </svg>
+
+      <div class="cards">
+        <div class="letter">
+          <div class="f">
+            <svg class="lace" id="lace" viewBox="-2.2 -2.2 76.4 126.4" aria-hidden="true"></svg>
+            <div class="sheet">
+              <h1>صباحٌ يليق بتميّزكنّ</h1>
+              <div class="hair" aria-hidden="true"><i></i></div>
+              <p class="lead">لأن للإنجاز فرحته، ولصانعاته مكانة خاصة في قلوبنا.</p>
+              <p>ندعوكنّ إلى صباحٍ استثنائي، نحتفي فيه بكنّ، ونتشارك فرحة الإنجاز على مائدة إفطار وفنجان قهوة، وتفاصيل أُعدّت بكل حب لأجلكنّ.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="frame">
+          <div class="f">
+            <svg viewBox="-4 -4 108 136" id="oval" role="img" aria-label="شعار مدارس بنات الغد الأهلية">
+              <defs>
+                <pattern id="mesh2" width="2" height="3.4" patternUnits="userSpaceOnUse"><path d="M0 0L2 3.4M2 0L0 3.4" stroke="#fff" stroke-width=".22"/></pattern>
+                <radialGradient id="well" cx=".5" cy=".45" r=".55"><stop offset=".78" stop-color="#fffefd"/><stop offset="1" stop-color="#efe6e6"/></radialGradient>
+              </defs>
+              <g id="ovalLace"></g>
+              <ellipse cx="50" cy="64" rx="39.6" ry="52.6" fill="url(#well)"/>
+              <image href="logo.png" x="14.5" y="41.6" width="71" height="45" preserveAspectRatio="xMidYMid meet"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <svg class="pocket" viewBox="0 0 100 64" preserveAspectRatio="none" aria-hidden="true">
+        <defs><clipPath id="pk"><path d="M0 0L47.3 35Q50 37.2 52.7 35L100 0V64H0Z"/></clipPath></defs>
+        <g filter="url(#grain)">
+          <path d="M0 0L47.3 35Q50 37.2 52.7 35L100 0V64H0Z" fill="url(#gL)"/>
+          <path d="M100 .6L52.4 36L100 63.4Z" fill="url(#gR)"/>
+          <path d="M0 64L45.6 32.6Q50 29.6 54.4 32.6L100 64Z" fill="url(#gB)"/>
+        </g>
+        <rect width="100" height="64" fill="url(#emb)" clip-path="url(#pk)"/>
+        <!-- embossed inset rule following the bottom flap -->
+        <path d="M8 61L47 34.6Q50 32.6 53 34.6L92 61" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width=".25" transform="translate(0 -.15)"/>
+        <path d="M8 61L47 34.6Q50 32.6 53 34.6L92 61" fill="none" stroke="#7d3767" stroke-opacity=".2" stroke-width=".25" transform="translate(0 .2)"/>
+        <!-- creases and edges -->
+        <path d="M0 64L45.6 32.6Q50 29.6 54.4 32.6L100 64" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width=".22"/>
+        <path d="M.4 64.2L45.8 32.9Q50 30.1 54.2 32.9L99.6 64.2" fill="none" stroke="#7d3767" stroke-opacity=".22" stroke-width=".6" transform="translate(0 -1)"/>
+        <path d="M0 0L47.3 35M100 .6L52.6 35.6" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width=".2"/>
+        <path d="M100 .6L52.4 36" fill="none" stroke="#7d3767" stroke-opacity=".25" stroke-width=".5" transform="translate(-.55 .1)"/>
+        <path d="M.15 0V63.85H99.85V0" fill="none" stroke="#9c4f80" stroke-opacity=".45" stroke-width=".3"/>
+        <path d="M.5 .5V63.5H99.5" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width=".2"/>
+      </svg>
+
+      <div class="flap" id="flap" aria-hidden="true">
+        <svg class="out" viewBox="0 0 100 40" preserveAspectRatio="none">
+          <defs><clipPath id="fl"><path d="M0 0H100L54.2 34.6Q50 37.8 45.8 34.6Z"/></clipPath></defs>
+          <path d="M0 0H100L54.2 34.6Q50 37.8 45.8 34.6Z" fill="url(#gF)" filter="url(#grain)"/>
+          <rect width="100" height="40" fill="url(#emb)" clip-path="url(#fl)"/>
+          <path d="M7 2.4H93L53.4 32Q50 34.6 46.6 32Z" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width=".25" transform="translate(0 -.15)"/>
+          <path d="M7 2.4H93L53.4 32Q50 34.6 46.6 32Z" fill="none" stroke="#7d3767" stroke-opacity=".2" stroke-width=".25" transform="translate(0 .2)"/>
+          <path d="M100 0L54.2 34.6Q50 37.8 45.8 34.6L0 0" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width=".22"/>
+        </svg>
+        <svg class="in" viewBox="0 0 100 40" preserveAspectRatio="none">
+          <path d="M0 40H100L54.2 5.4Q50 2.2 45.8 5.4Z" fill="#bf7ba7" filter="url(#grain)"/>
+          <path d="M0 40H100L54.2 5.4Q50 2.2 45.8 5.4Z" fill="url(#gIn)" opacity=".3"/>
+        </svg>
+      </div>
+
+      <div class="front">
+        <div class="pct">
+          <div class="f">
+            <svg viewBox="-2 -2 104 74" aria-hidden="true">
+              <defs><linearGradient id="pinkCard" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8e8f1"/><stop offset=".55" stop-color="#f2dbe8"/><stop offset="1" stop-color="#ecd1e1"/></linearGradient></defs>
+              <rect x="1.2" y="1.6" width="98" height="68" rx="1.2" fill="#d4aec6"/>
+              <rect x="0" y="0" width="98" height="68" rx="1.2" fill="url(#pinkCard)" filter="url(#grain)"/>
+              <rect x=".3" y=".3" width="97.4" height="67.4" rx="1" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width=".5"/>
+              <rect x="5" y="5" width="88" height="58" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width=".8" transform="translate(-.3 -.3)"/>
+              <rect x="5" y="5" width="88" height="58" fill="none" stroke="#c08aac" stroke-opacity=".5" stroke-width=".6" transform="translate(.3 .3)"/>
+            </svg>
+            <b><span>٩٤٪</span></b>
+          </div>
+        </div>
+      </div>
+
+      <div class="rose" aria-hidden="true"><svg viewBox="-50 -50 100 100"><use href="#rose" x="-50" y="-50" width="100" height="100"/></svg></div>
+
+      <div class="say bot"><span>دعوتكنّ الخاصة بانتظاركنّ.</span></div>
+    </div>
+  </div>
+
+  <div class="end">
+    <p>صباحٌ من الفرح، لأجلكنّ.</p>
+    <div class="sign"><small>مديرة المدرسة</small><strong>عبير خالد</strong></div>
+  </div>
+</main>
+
+<script>
+{
+const NS='http://www.w3.org/2000/svg',root=document.documentElement,$=id=>document.getElementById(id);
+const el=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p&&p.appendChild(e);return e};
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+
+/* ---- carved ivory rose ---- */
+const R=$('roseG');
+el('circle',{r:44,fill:'#efe6e2',opacity:.0},R);
+const petal='M0 0C-21 -5 -27 -33 -10 -43C-4 -46 4 -46 10 -43C27 -33 21 -5 0 0Z';
+[[5,1,0,'#e2d4d0'],[5,.76,36,'#e0d1cd'],[4,.54,12,'#ddcdc9'],[3,.36,60,'#d9c8c4']].forEach(([n,s,o,st])=>{
+  for(let i=0;i<n;i++){const t=`rotate(${o+i*360/n}) scale(${s})`;
+    el('path',{d:petal,transform:t+' translate(0 1.4)',fill:'#cdb9b6',opacity:.55},R);
+    el('path',{d:petal,transform:t,fill:'url(#petalG)',stroke:st,'stroke-width':.7/s},R);
+    el('path',{d:'M-14 -38C-6 -43 6 -43 14 -38',transform:t,fill:'none',stroke:'#fff','stroke-width':1.6/s,'stroke-linecap':'round',opacity:.9},R)}});
+el('path',{d:'M-1 -9C7 -10 10 -2 6 4C2 9 -7 8 -8 1C-9 -5 -3 -8 2 -6C6 -4 5 2 1 3C-2 4 -3 0 -1 -1',fill:'#f7f0ec',stroke:'#d6c4c0','stroke-width':1.1,'stroke-linecap':'round'},R);
+el('path',{d:'M-1 -9C7 -10 10 -2 6 4',fill:'none',stroke:'#fff','stroke-width':.8,transform:'translate(-.6 -.6)'},R);
+
+/* ---- fine white lace for the letter edges ---- */
+const lace=(g,pts,o)=>{const sh=el('g',{fill:'#dfd0d2',transform:'translate(.16 .24)'},g),wh=el('g',{fill:'#fff'},g),dt=el('g',{},g);
+  pts.forEach(([x,y,a,b])=>{
+    [sh,wh].forEach(k=>{el('circle',{cx:x+a*o.s,cy:y+b*o.s,r:o.r},k);el('circle',{cx:x+a*(o.s+o.r+o.p*1.4),cy:y+b*(o.s+o.r+o.p*1.4),r:o.p},k)});
+    el('circle',{cx:x+a*o.s,cy:y+b*o.s,r:o.r*.32,fill:'#efe4e4'},dt);
+    el('circle',{cx:x-a*o.e,cy:y-b*o.e,r:o.r*.55,fill:'none',stroke:'#fff','stroke-width':o.r*.32},dt)})};
+const L=$('lace'),W=72,H=122,B=5;
+const d1=el('defs',{},L),mp=el('pattern',{id:'mesh',width:1.3,height:2.2,patternUnits:'userSpaceOnUse'},d1);
+el('path',{d:'M0 0L1.3 2.2M1.3 0L0 2.2',stroke:'#fff','stroke-width':.15},mp);
+const per=[],nx=Math.round(W/2),ny=Math.round(H/2);
+for(let i=0;i<=nx;i++){const x=i*W/nx;per.push([x,0,0,-1],[x,H,0,1])}
+for(let i=1;i<ny;i++){const y=i*H/ny;per.push([0,y,-1,0],[W,y,1,0])}
+const g0=el('g',{},L);
+el('rect',{width:W,height:H,fill:'#f5eeec'},L);
+const band=`M0 0H${W}V${H}H0Z M${B} ${B}V${H-B}H${W-B}V${B}Z`;
+el('path',{d:band,'fill-rule':'evenodd',fill:'url(#mesh)'},L);
+lace(g0,per,{s:.5,r:.95,p:.26,e:1.25});
+const L2=el('g',{},L);per.forEach(([x,y,a,b],i)=>{if(i%2)return;el('path',{d:`M${x-a*3.2} ${y-b*3.2}m${b?-.7:0} ${a?-.7:0}l${b?1.4:0} ${a?1.4:0}`,stroke:'#fff','stroke-width':.32},L2);el('circle',{cx:x-a*2.4,cy:y-b*2.4,r:.18,fill:'#fff'},L2)});
+el('rect',{x:B-.8,y:B-.8,width:W-2*B+1.6,height:H-2*B+1.6,fill:'none',stroke:'#fff','stroke-width':.5},L);
+el('rect',{x:B,y:B,width:W-2*B,height:H-2*B,fill:'none',stroke:'#e4d6d8','stroke-width':.2},L);
+
+/* ---- white lace oval around the logo ---- */
+const O=$('ovalLace'),cx=50,cy=64;
+const ring=(rx,ry,n)=>Array.from({length:n},(_,i)=>{const t=i/n*Math.PI*2,x=cx+rx*Math.cos(t),y=cy+ry*Math.sin(t);let a=Math.cos(t)/rx,b=Math.sin(t)/ry;const m=Math.hypot(a,b);return [x,y,a/m,b/m]});
+el('path',{d:`M${cx-48.6} ${cy}a48.6 62.6 0 1 0 97.2 0a48.6 62.6 0 1 0-97.2 0Z M${cx-40} ${cy}a40 53 0 1 1 80 0a40 53 0 1 1-80 0Z`,'fill-rule':'evenodd',fill:'#f4ecea'},O);
+el('path',{d:`M${cx-48.6} ${cy}a48.6 62.6 0 1 0 97.2 0a48.6 62.6 0 1 0-97.2 0Z M${cx-40} ${cy}a40 53 0 1 1 80 0a40 53 0 1 1-80 0Z`,'fill-rule':'evenodd',fill:'url(#mesh2)'},O);
+lace(O,ring(48.4,62.4,64),{s:.6,r:2.35,p:.62,e:3.1});
+ring(44,57.6,32).forEach(([x,y,a,b])=>{const ang=Math.atan2(b,a)*180/Math.PI+90;
+  el('ellipse',{cx:x,cy:y,rx:1.2,ry:2.7,transform:`rotate(${ang} ${x} ${y})`,fill:'#fff',stroke:'#e6d8da','stroke-width':.25},O);
+  el('ellipse',{cx:x,cy:y,rx:.4,ry:1.4,transform:`rotate(${ang} ${x} ${y})`,fill:'#efe5e5'},O)});
+el('ellipse',{cx,cy,rx:40.6,ry:53.6,fill:'none',stroke:'#fff','stroke-width':1.6},O);
+el('ellipse',{cx,cy,rx:39.8,ry:52.8,fill:'none',stroke:'#dfcfd3','stroke-width':.35},O);
+
+/* ---- ivory card stock under the envelope, with a blind-embossed rule ---- */
+const M=$('mat');let dk='M0 1.2';for(let x=0;x<=107;x+=1.5)dk+=`L${x} ${(rnd()*1.1).toFixed(2)}`;dk+='L107 73L0 73Z';
+el('path',{d:dk,fill:'#fdfaf6'},M);
+el('rect',{x:3.5,y:4,width:100,height:65.5,fill:'none',stroke:'#fff','stroke-width':.5,transform:'translate(-.25 -.25)'},M);
+el('rect',{x:3.5,y:4,width:100,height:65.5,fill:'none',stroke:'#e3d5d1','stroke-width':.35},M);
+
+/* ---- slow celebratory air: glints, petals and a little paper confetti ---- */
+const air=$('air'),C=['#ffffff','#fffdfc','#fdfbfa','#ffffff','#fcf9f9'];
+const spot=()=>{const side=rnd()<.5;return side?rnd()*22:78+rnd()*22};
+for(let i=0;i<9;i++){const g=document.createElement('i');g.className='glint';g.style.cssText=`left:${spot()}%;top:${6+rnd()*86}%;--t:${3.4+rnd()*3}s;--d:${-rnd()*5}s;transform:scale(${.6+rnd()*.7})`;air.appendChild(g)}
+const drop=(cls,n)=>{for(let i=0;i<n;i++){const f=document.createElement('i');f.className='fall '+cls;
+  f.style.cssText=`left:${spot()}%;--t:${20+rnd()*14}s;--d:${-rnd()*30}s;--c:${C[i%C.length]}`;f.innerHTML='<b></b>';air.appendChild(f)}};
+drop('petal',5);drop('bit',8);
+
+/* ---- centre the closed envelope ---- */
+const comp=$('comp'),env=$('env');
+const measure=()=>{comp.style.transition='none';comp.style.setProperty('--sc','1');comp.style.setProperty('--dy','0px');
+  const b=env.getBoundingClientRect();comp.style.setProperty('--dy',(innerHeight*.52-(b.top+b.height/2))+'px');
+  comp.style.removeProperty('--sc');comp.offsetHeight;comp.style.transition=''};
+measure();addEventListener('resize',()=>root.classList.contains('closed')&&measure());
+document.fonts&&document.fonts.ready.then(()=>root.classList.contains('closed')&&measure());
+
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---- opening ---- */
+let opened=false;
+const open=()=>{if(opened)return;opened=true;env.setAttribute('aria-label','الدعوة مفتوحة');
+  root.classList.add('opening');
+  setTimeout(()=>$('flap').classList.add('low'),reduce?0:640);
+  setTimeout(()=>{root.classList.remove('closed');comp.style.setProperty('--dy','0px');root.classList.add('open')},reduce?0:1100);
+  setTimeout(()=>root.classList.add('flash'),reduce?0:3000);
+  setTimeout(()=>root.classList.add('done'),reduce?0:3500)};
+env.addEventListener('click',open);
+env.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}});
+}
+</script>
+</body>
+</html>
